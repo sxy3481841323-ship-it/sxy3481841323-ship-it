@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="105" viewBox="0 0 1200 105" role="img" aria-label="Footer Wave">
+  <defs>
+    <clipPath id="footClip_light"><rect width="1200" height="105" /></clipPath>
+    <linearGradient id="footGrad_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#4338ca" />
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .fw-slow { animation: fDrift 7s ease-in-out infinite alternate; }
+        .fw-fast { animation: fDrift 5s ease-in-out infinite alternate-reverse; }
+      }
+      @keyframes fDrift { from { transform: translateX(-20px); } to { transform: translateX(20px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip_light)">
+    <path class="fw-slow" d="M-40,46 C240,0 480,88 740,38 C960,-4 1090,62 1240,32 L1240,105 L-40,105 Z" fill="url(#footGrad_light)" />
+    <path class="fw-fast" d="M-40,60 C280,14 540,94 800,48 C1000,12 1110,70 1240,46 L1240,105 L-40,105 Z" fill="#ffffff" opacity="0.16" />
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+briefs/
+work/
+preview.html
+style-gallery.html
+tools/build_assets.py
+tools/capture_media.py
+tools/validate_profile.py
