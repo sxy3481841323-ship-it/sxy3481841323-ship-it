@@ -12,27 +12,27 @@ OUT_DIR = ROOT / "assets" / "generated"
 PALETTES = {
     "dark": {
         "bg": "#0d1117",
-        "card": "#161b22",
-        "border": "#30363d",
-        "text": "#e6edf3",
-        "muted": "#8b949e",
-        "rose": "#f43f5e",
-        "blue": "#38bdf8",
-        "amber": "#f59e0b",
-        "green": "#10b981",
-        "track": "#21262d",
+        "card": "#221f1d",
+        "border": "#49413c",
+        "text": "#f3ede3",
+        "muted": "#c2b4a6",
+        "rose": "#ef9081",
+        "blue": "#a4bbce",
+        "amber": "#e8ba85",
+        "green": "#8dc5ad",
+        "track": "#463d33",
     },
     "light": {
         "bg": "#ffffff",
-        "card": "#f6f8fa",
-        "border": "#d0d7de",
-        "text": "#1f2328",
-        "muted": "#656d76",
-        "rose": "#e11d48",
-        "blue": "#0969da",
-        "amber": "#d97706",
-        "green": "#1a7f37",
-        "track": "#eaeef2",
+        "card": "#faf7f1",
+        "border": "#ded5ca",
+        "text": "#382b25",
+        "muted": "#6a5e55",
+        "rose": "#a74439",
+        "blue": "#465c70",
+        "amber": "#945b24",
+        "green": "#386653",
+        "track": "#ece4d8",
     },
 }
 
@@ -71,19 +71,29 @@ def fetch_github_metrics(owner: str) -> dict:
     longest_streak = 0
     cur_run = 0
     prev_d = None
+    best_end = None
     for ds in active_days:
         cur_d = dt.date.fromisoformat(ds)
         if prev_d and (cur_d - prev_d).days == 1:
             cur_run += 1
         else:
             cur_run = 1
-        longest_streak = max(longest_streak, cur_run)
+        if cur_run > longest_streak:
+            best_end = cur_d
+            longest_streak = cur_run
         prev_d = cur_d
 
-    # Build 32-day series ending at latest commit day (or today)
-    end_d = dt.date.fromisoformat(active_days[-1]) if active_days else dt.date.today()
+    # Build 48-day series ending at latest commit day (or today)
+    end_d = dt.datetime.now(dt.timezone.utc).date()
+    if prev_d is None or (end_d - prev_d).days > 1:
+        cur_run = 0
+    first_day = dt.date.fromisoformat(active_days[0]).strftime("%b %d") if active_days else None
+    streak_dates = "—"
+    if best_end:
+        best_start = best_end - dt.timedelta(days=longest_streak - 1)
+        streak_dates = f"{best_start:%b %d} – {best_end:%b %d}"
     series = []
-    for i in range(31, -1, -1):
+    for i in range(47, -1, -1):
         d_str = (end_d - dt.timedelta(days=i)).isoformat()
         series.append((d_str, day_counts.get(d_str, 0)))
 
@@ -93,8 +103,20 @@ def fetch_github_metrics(owner: str) -> dict:
         "active_days": len(active_days),
         "longest_streak": longest_streak,
         "current_streak": cur_run,
+        "commit_period": first_day + " – Present" if first_day else "—",
+        "streak_dates": streak_dates,
         "series": series,
     }
+
+
+def last_skill_count(theme: str) -> str:
+    """The live feed step refreshes this count from registry.json after rendering."""
+    badge=OUT_DIR/f"badge-skills-{theme}.svg"
+    if not badge.exists():
+        return "0"
+    import re
+    match=re.search(r"(\d+) 项共享技能", badge.read_text(encoding="utf-8"))
+    return match[1] if match else "0"
 
 
 def render_dual_stats_svg(m: dict, theme: str) -> str:
@@ -118,18 +140,18 @@ def render_dual_stats_svg(m: dict, theme: str) -> str:
 
     <circle cx="30" cy="142" r="4" fill="{c['rose']}" />
     <text x="44" y="146" fill="{c['muted']}">Shared Skills Published</text>
-    <text x="424" y="146" text-anchor="end" font-weight="700" fill="{c['text']}">138</text>
+    <text x="424" y="146" text-anchor="end" font-weight="700" fill="{c['text']}">{last_skill_count(theme)}</text>
   </g>
-  <rect x="24" y="162" width="180" height="7" rx="3" fill="#facc15" />
-  <rect x="208" y="162" width="130" height="7" rx="3" fill="#f97316" />
-  <rect x="342" y="162" width="82" height="7" rx="3" fill="#3b82f6" />
+  <rect x="24" y="162" width="180" height="7" rx="3" fill="#bd9b64" />
+  <rect x="208" y="162" width="130" height="7" rx="3" fill="#b75a47" />
+  <rect x="342" y="162" width="82" height="7" rx="3" fill="#59806a" />
 
   <!-- Right: Streak Stats -->
   <rect x="470.5" y="0.5" width="449" height="187" rx="10" fill="{c['card']}" stroke="{c['border']}" />
   <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
     <text x="542" y="92" font-size="28" font-weight="800" fill="{c['text']}">{m['total_commits']}</text>
     <text x="542" y="116" font-size="12" font-weight="600" fill="{c['muted']}">Total Commits</text>
-    <text x="542" y="136" font-size="11" fill="{c['muted']}">Nov 12 – Present</text>
+    <text x="542" y="136" font-size="11" fill="{c['muted']}">{m.get('commit_period','—')}</text>
 
     <line x1="615" y1="34" x2="615" y2="154" stroke="{c['border']}" stroke-width="1" />
 
@@ -142,7 +164,7 @@ def render_dual_stats_svg(m: dict, theme: str) -> str:
 
     <text x="848" y="92" font-size="28" font-weight="800" fill="{c['text']}">{m['longest_streak']}</text>
     <text x="848" y="116" font-size="12" font-weight="600" fill="{c['muted']}">Longest Streak</text>
-    <text x="848" y="136" font-size="11" fill="{c['muted']}">Nov 23 – Dec 13</text>
+    <text x="848" y="136" font-size="11" fill="{c['muted']}">{m.get('streak_dates','—')}</text>
   </g>
 </svg>
 '''

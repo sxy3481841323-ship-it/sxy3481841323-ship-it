@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="223" viewBox="0 0 920 223" role="img" aria-label="agent-skills 的 142 项共享技能与双向同步" font-family="Arial, Helvetica, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#382B25">
+<rect width="920" height="223" fill="#FAF7F1" rx="8"/>
+<text x="30" y="54" font-size="27" font-weight="700" fill="#A74439" text-anchor="start">agent-skills</text>
+<text x="186" y="54" font-size="19" font-weight="600" fill="#A74439" text-anchor="start">142 项</text>
+<text x="30" y="84" font-size="17" font-weight="400" fill="#6E5B50" text-anchor="start">SKILL.md + Scripts + Assets</text>
+<text x="423" y="54" font-size="22" font-weight="700" fill="#382B25" text-anchor="middle">sync_skills.py</text>
+<text x="423" y="84" font-size="17" font-weight="400" fill="#6E5B50" text-anchor="middle">双向同步校验</text>
+<path d="M279 51 H324 l-6 -5 M324 51 l-6 5 M324 66 H279 l6 -5 M279 66 l6 5 M525 51 H570 l-6 -5 M570 51 l-6 5 M570 66 H525 l6 -5 M525 66 l6 5" stroke="#6E5B50" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="598" y="54" font-size="20" font-weight="700" fill="#386653" text-anchor="start">Antigravity · DeepSeek</text>
+<text x="598" y="84" font-size="20" font-weight="700" fill="#386653" text-anchor="start">Codex · Claude Code</text>
+<path d="M30 114 H890" stroke="#DCCCBC" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 149 h13" stroke="#386653" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="155" font-size="20" font-weight="400" fill="#382B25" text-anchor="start">Three.js PBR / Water / Shaders</text>
+<path d="M461 149 h13" stroke="#386653" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="487" y="155" font-size="20" font-weight="400" fill="#382B25" text-anchor="start">Causal Barra &amp; Crowding Quant</text>
+<path d="M30 186 h13" stroke="#386653" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="192" font-size="20" font-weight="400" fill="#382B25" text-anchor="start">Dual-Brain / Tri-Agent Harness</text>
+<path d="M461 186 h13" stroke="#386653" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="487" y="192" font-size="20" font-weight="400" fill="#382B25" text-anchor="start">Editorial &amp; Spatial UI Systems</text>
+</svg>

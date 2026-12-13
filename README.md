@@ -1,71 +1,56 @@
+<p align="center"><img src="assets/alex/lake.jpg" width="100%" alt="Hello, World" /></p>
+
+<p align="center">
+  <a href="#量化研究"><picture><source media="(max-width: 760px)" srcset="assets/alex/quant-small.jpg" /><img src="assets/alex/quant.jpg" width="32%" alt="量化研究" /></picture></a>
+  <a href="#3d-游戏"><picture><source media="(max-width: 760px)" srcset="assets/alex/bruce-small.jpg" /><img src="assets/alex/bruce.jpg" width="32%" alt="3D 游戏" /></picture></a>
+  <a href="#开发工具"><picture><source media="(max-width: 760px)" srcset="assets/alex/radar-small.jpg" /><img src="assets/alex/radar.jpg" width="32%" alt="开发工具" /></picture></a>
+</p>
+
+## 项目概览
+
+- **[量化策略研究](#量化策略研究)** — 多因子选股与 ETF 资产配置
+- **[flashlight · 全球市场观察](#flashlight--全球市场观察)** — 每天一份晨报，跟踪中港美市场与跨资产行情
+- **[布鲁斯日常 · 幸福指数俱乐部](#布鲁斯日常--幸福指数俱乐部)** — 一款 3D 陪伴游戏，和腊肠犬布鲁斯一起探索海岸与雪山
+- **[野生 AI 雷达](#野生-ai-雷达)** — 开发者社区的新工具、实测与交互演示
+- **[agent-skills](#agent-skills)** — 跨项目复用的 3D、界面设计与量化研究技能库
+
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/hero-banner-dark.svg" />
-    <img src="assets/cards/hero-banner-light.svg" width="100%" alt="Hello, World - Quant · 3D WebGL · Agent Systems" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/github-candles-dark.svg" /><img src="assets/generated/github-candles-light.svg" width="100%" alt="由公开仓库提交量合成的贡献 K 线示意" /></picture>
 </div>
 
-## 🧭 项目概览
-
-- 🐶 **[布鲁斯日常 · 幸福指数俱乐部](https://www.brucehappinessclub.top)** — 一张 3D 微缩地图，一只奶油长毛腊肠犬，陪它玩小游戏攒幸福指数
-- 📡 **[野生 AI 雷达](https://sxy3481841323-ship-it.github.io/ai-pulse-radar/)** — 每天自动抓一手热帖、实测和大厂动态，附带即用 Skill
-- 📈 **量化影子盘** — 多因子选股 + 全周期 ETF，两套策略在跑模拟盘
-- 📰 **flashlight · 全球市场观察** — 每日晨报快照，联动中港美指数与跨资产行情
-- 🧰 **[agent-skills](https://github.com/sxy3481841323-ship-it/agent-skills)** — Antigravity、Codex、Claude Code 共用的技能库
-
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/generated/github-candles-dark.svg" />
-    <img src="assets/generated/github-candles-light.svg" width="100%" alt="Contribution Candlestick Chart (OHLCV)" />
-  </picture>
-</div>
-
-<div align="center">
-  <a href="https://www.brucehappinessclub.top">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-bruce-dark.svg" />
-      <img src="assets/cards/badge-bruce-light.svg" height="28" alt="BRUCE 3D · 在线试玩" />
-    </picture>
-  </a>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-flashlight-dark.svg" />
-    <img src="assets/cards/badge-flashlight-light.svg" height="28" alt="FLASHLIGHT · 全球市场晨报" />
-  </picture>
-  <a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-radar-dark.svg" />
-      <img src="assets/cards/badge-radar-light.svg" height="28" alt="野生 AI 雷达 · 在线访问" />
-    </picture>
-  </a>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-quant-dark.svg" />
-    <img src="assets/cards/badge-quant-light.svg" height="28" alt="QUANT · 2 套策略模拟盘中" />
-  </picture>
-  <a href="https://github.com/sxy3481841323-ship-it/agent-skills">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-skills-dark.svg" />
-      <img src="assets/cards/badge-skills-light.svg" height="28" alt="AGENT-SKILLS · 138 项共享技能" />
-    </picture>
-  </a>
+  <a href="https://www.brucehappinessclub.top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-bruce-dark.svg" /><img src="assets/cards/badge-bruce-light.svg" height="28" alt="BRUCE 3D · 在线试玩" /></picture></a>
+  <a href="#flashlight--全球市场观察"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-flashlight-dark.svg" /><img src="assets/cards/badge-flashlight-light.svg" height="28" alt="FLASHLIGHT · 全球市场晨报" /></picture></a>
+  <a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-radar-dark.svg" /><img src="assets/cards/badge-radar-light.svg" height="28" alt="野生 AI 雷达 · 在线访问" /></picture></a>
+  <a href="#量化策略研究"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/badge-quant-dark.svg" /><img src="assets/cards/badge-quant-light.svg" height="28" alt="QUANT · 策略研究与回测" /></picture></a>
+  <a href="https://github.com/sxy3481841323-ship-it/agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/badge-skills-dark.svg" /><img src="assets/generated/badge-skills-light.svg" height="28" alt="AGENT-SKILLS · 共享技能库" /></picture></a>
 </div>
 
 ---
 
-## 🛠 项目展示
+## 3D 游戏
 
-### 🐶 布鲁斯日常 · 幸福指数俱乐部
+### 布鲁斯日常 · 幸福指数俱乐部
 
 <div align="center">
   <a href="https://www.brucehappinessclub.top">
-    <img src="assets/media/bruce-twilight-poster.jpg" width="100%" alt="瑞士雪山宫殿 · 暮雪蓝调 3D 实景" />
+    <img src="assets/media/bruce-twilight-poster.jpg" width="100%" alt="布鲁斯日常 · 阿尔卑斯雪屋场景实机画面" />
   </a>
 </div>
 
-全画幅 Three.js 建筑微缩 3D 网页游戏：瑞士雪山宫殿「暮雪蓝调」冷暖光影、黄铜壁炉、阿尔卑斯敞篷缆车、3000m 冰川悬空桥与全服实时排行榜 · [▶ 在线试玩](https://www.brucehappinessclub.top)
+电梯一停，布鲁斯就在门后等你。从海岸庄园出发，陪这只奶油色的长毛腊肠犬逛咖啡馆和有机市集，乘白帆游艇出海，或到阿尔卑斯雪屋看雪。
+
+在这款用 Three.js 制作的 3D 网页游戏里，日常互动会改变布鲁斯的幸福指数，分数实时同步到全服荣誉榜。
+
+[在线试玩 →](https://www.brucehappinessclub.top)
 
 ---
 
-### 📡 野生 AI 雷达
+## 开发工具
+
+[野生 AI 雷达](#野生-ai-雷达)　·　[agent-skills 技能库](#agent-skills)
+
+### 野生 AI 雷达
 
 <div align="center">
   <a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">
@@ -73,85 +58,82 @@
   </a>
 </div>
 
-面向玩 AI 的开发者：自动抓取一手极客热帖与企业动态，内置 4 个可交互 WebGL / 物理 / 量化订单流沙盘与即用 Skill · [▶ 打开雷达](https://sxy3481841323-ship-it.github.io/ai-pulse-radar/) · [⭐ Star 仓库](https://github.com/sxy3481841323-ship-it/ai-pulse-radar)
+每天从开发者社区和企业公告里挑选值得看的新工具与实测，附上原始出处。图中的「H-07 游隼」是雷达里四个交互演示之一。
 
----
+[打开雷达 →](https://sxy3481841323-ship-it.github.io/ai-pulse-radar/)　·　[查看源码](https://github.com/sxy3481841323-ship-it/ai-pulse-radar)
 
-### 📈 量化影子盘
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/quant-card-dark.svg" />
-    <img src="assets/cards/quant-card-light.svg" width="100%" alt="量化影子盘策略净值与回测指标" />
-  </picture>
-</div>
-
-两套策略均通过 `DeepSeek + Codex` 双盲审查与 P0 零泄漏检验，现于模拟盘每日运行。
-
----
-
-### 🧰 agent-skills
+### agent-skills
 
 <div align="center">
   <a href="https://github.com/sxy3481841323-ship-it/agent-skills">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/skills-card-dark.svg" />
-      <img src="assets/cards/skills-card-light.svg" width="100%" alt="agent-skills 138 项共享技能架构" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/generated/skills-card-dark.svg" />
+      <img src="assets/generated/skills-card-light.svg" width="100%" alt="agent-skills · 跨项目技能管理与协作" />
     </picture>
   </a>
 </div>
 
-单一维护源同步至 `Antigravity`、`Codex CLI` 与 `Claude Code`，覆盖 Three.js PBR/着色器、因果量化风控与双脑并发工作流 · [⭐ Star 仓库](https://github.com/sxy3481841323-ship-it/agent-skills)
+日常开发使用 Antigravity、DeepSeek、Codex 和 Claude Code。我把常用的工作方法整理成可复用的技能，涵盖 Three.js 材质、着色器、界面设计与量化研究。
+
+[浏览技能目录 →](https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/CATALOG.md)　·　[查看源码](https://github.com/sxy3481841323-ship-it/agent-skills)
 
 ---
 
-### 📰 flashlight · 全球市场观察
+## 量化研究
 
-全球宏观与跨资产市场观察台：每日 07:10 固化晨报快照与 7×24 DeepSeek 一手信源核查，覆盖宏观政策、重点产业与具名机构观点，联动中港美现货指数及汇率、美债、黄金、原油行情。
+[策略研究与回测](#量化策略研究)　·　[flashlight 市场晨报](#flashlight--全球市场观察)
+
+### 量化策略研究
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/quant-card-dark.svg" />
+    <img src="assets/cards/quant-card-light.svg" width="100%" alt="多因子选股与全周期 ETF 策略历史回测" />
+  </picture>
+</div>
+
+研究参考券商近期发布的金融工程研报，围绕多因子选股与 ETF 资产配置，重点关注因子挖掘、组合构建与风险归因。
+
+### flashlight · 全球市场观察
+
+每天 07:10 保存一份晨报快照，对照国内政策、全球事件与机构观点，跟踪中港美指数、汇率、美债、黄金和原油。
 
 ---
 
-## 🧪 技术栈
+## 技术栈
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/tech-stack-dark.svg" />
-    <img src="assets/cards/tech-stack-light.svg" width="100%" alt="技术栈与工具链" />
+    <img src="assets/cards/tech-stack-light.svg" width="100%" alt="技术栈 · 开发工具包括 Antigravity、DeepSeek、Codex 和 Claude Code" />
   </picture>
 </div>
 
 ---
 
-## ⚡ 实时动态
+## 近期动态
 
 <!-- live_feed starts -->
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📡 野生 AI 雷达 · 最新一期情报</strong><br /><br />
-      • <a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI发布GPT-6.3 Astra旗舰模型</a><br />
-      • <a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">谷歌搜索上线Nano Banana 3图像编辑</a><br />
-      • <a href="https://simedw.com/2026/12/10/skiva-retro-console/">给娃做的 NFC 刷卡复古游戏机</a><br />
-      • <a href="https://github.com/McFredward/TableTop-Beamer">桌游投影：给棋盘铺动态特效</a><br />
-      • <a href="https://github.com/dadanobel/ptolemy">在苹果芯片上跑 Mac OS 9 的模拟器</a><br /><br />
-      <sub><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">查看完整雷达 →</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>🎲 今日技能抽卡</strong> · <a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/interactive-portfolio/SKILL.md"><code>interactive-portfolio</code></a><br />
-      <sub>Expert in building portfolios that actually land jobs and clients - not just showing work, but creating memora…</sub><br /><br />
-      <strong>🔨 近期功能提交</strong><br />
-      • <code>agent-skills</code> <a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">feat(skills): add sleep-shift-autopilot, dee…</a> <sub>11-27</sub><br />
-      • <code>agent-skills</code> <a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">feat(skills): add 3D water/materials, Web Au…</a> <sub>11-27</sub><br />
-      • <code>agent-skills</code> <a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/e4101760e39090a0d87754b0470a027d92984a2c">Separate read-only creative discovery from M…</a> <sub>11-26</sub><br />
-      • <code>agent-skills</code> <a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/20d1e781a550d7bddd1fa975e864293a6d1ee79e">Resolve workspace-wide skill paths from the …</a> <sub>11-26</sub>
-    </td>
-  </tr>
-</table>
+<p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
+<p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
+<p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/ui-states/SKILL.md">ui-states</a>　·　界面设计与审美打磨</p>
+<details>
+<summary>野生 AI 雷达 · 本期选读</summary>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI发布GPT-6.3 Astra旗舰模型</a></li>
+<li><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">DeepMind推出电网拥堵缓解模型</a></li>
+<li><a href="https://simedw.com/2026/12/10/skiva-retro-console/">给娃做的 NFC 刷卡复古游戏机</a></li>
+<li><a href="https://github.com/McFredward/TableTop-Beamer">桌游投影：给棋盘铺动态特效</a></li>
+<li><a href="https://github.com/dadanobel/ptolemy">在苹果芯片上跑 Mac OS 9 的模拟器</a></li>
+</ul>
+<p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
+</details>
 <!-- live_feed ends -->
 
 ---
 
-## 📊 GitHub 活动
+## GitHub 活动
 
 <div align="center">
   <picture>
@@ -161,12 +143,12 @@
 </div>
 
 <div align="center">
-  <sub>想一起做点什么？<a href="https://github.com/sxy3481841323-ship-it/sxy3481841323-ship-it/issues/new">开个 Issue 打个招呼</a></sub>
+  Thanks for stopping by.
 </div>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/footer-wave-dark.svg" />
-    <img src="assets/cards/footer-wave-light.svg" width="100%" alt="Footer Wave" />
+    <img src="assets/cards/footer-wave-light.svg" width="100%" alt="湖畔落日" />
   </picture>
 </div>

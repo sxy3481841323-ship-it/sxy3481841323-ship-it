@@ -1,9 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="178" height="28" viewBox="0 0 178 28" role="img" aria-label="野生 AI 雷达 在线访问">
-  <defs><clipPath id="cp_badge-radar"><rect width="178" height="28" rx="4" /></clipPath></defs>
-  <g clip-path="url(#cp_badge-radar)">
-    <rect x="0" y="0" width="98" height="28" fill="#1e293b" />
-    <rect x="98" y="0" width="80" height="28" fill="#7C3AED" />
-    <text x="49.0" y="18" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.5" fill="#ffffff">野生 AI 雷达</text>
-    <text x="138.0" y="18" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#ffffff">在线访问</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="28" viewBox="0 0 149 28">
+<rect x=".5" y=".5" rx="5" width="148" height="27" fill="#271f1b" stroke="#54453e"/>
+<text x="74.5" y="18.2" font-family="system-ui, sans-serif" text-anchor="middle" font-size="11" fill="#f7f0e4"><tspan font-weight="650" fill="#f09c87">野生 AI 雷达</tspan>　在线访问</text></svg>
