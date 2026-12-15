@@ -117,15 +117,15 @@
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/design-how-make-logo/SKILL.md">design-how-make-logo</a>　·　视觉艺术、品牌与演示</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/shared-creative-skills/SKILL.md">shared-creative-skills</a>　·　创意发散与产品构思</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
-<li><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI 发布旗舰模型 GPT-6.3 Astra</a></li>
-<li><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">谷歌搜索上线Nano Banana 3图像编辑</a></li>
-<li><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">AI 代理用 303 台显示器破 HDCP 2.x</a></li>
-<li><a href="https://no-slop-ui.dev/">No Slop UI：专治 AI 画出来的烂 UI</a></li>
-<li><a href="https://lasergrid.app/?from=rd-hn2">用镜子和传送门导激光的网页游戏</a></li>
+<li><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/">Google DeepMind 发布音乐生成模型 Lyria 4</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/">Google Flow 上线创意智能体</a></li>
+<li><a href="https://github.com/walidboulanouar/freefall">walidboulanouar/freefall</a></li>
+<li><a href="https://github.com/mrnote-ai/MRNote">mrnote-ai/MRNote</a></li>
+<li><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>
