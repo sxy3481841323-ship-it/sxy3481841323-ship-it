@@ -117,15 +117,15 @@
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/3d-harbour-water/SKILL.md">3d-harbour-water</a>　·　3D、材质与交互场景</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/break-ui/SKILL.md">break-ui</a>　·　界面设计与审美打磨</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
 <li><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/">DeepMind发布Lyria 4音乐生成模型</a></li>
 <li><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">DeepMind发布前沿决策模型</a></li>
-<li><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek V4.1 Flash 1214 发布</a></li>
-<li><a href="https://openai.com/index/meet-skydive/">Skydive：说句话就替你操作电脑</a></li>
-<li><a href="https://github.com/walidboulanouar/freefall">freefall：开源版 Skydive 替代</a></li>
+<li><a href="https://github.com/onuncapca1973/patchmind-free-api-for-blender">Blender 免费 AI 插件：只改你选中的那块</a></li>
+<li><a href="https://sparkyniner.github.io/undertone/">Undertone：靠超声波离线传消息</a></li>
+<li><a href="https://github.com/ds-kimi/keytremor">MacBook 的运动传感器能读出你敲了啥字</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>
