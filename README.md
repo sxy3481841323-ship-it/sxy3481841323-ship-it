@@ -117,15 +117,15 @@
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/design-philosophy/SKILL.md">design-philosophy</a>　·　界面设计与审美打磨</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/animation-vocabulary/SKILL.md">animation-vocabulary</a>　·　动效、手势与空间叙事</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
-<li><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">DeepMind发布Gemini Live新模型</a></li>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">谷歌发布Gemini Titanium安全模型</a></li>
-<li><a href="https://github.com/Jonnyhlkw/muse-xkit">免 API Key 抓 X 的 Python 工具包</a></li>
-<li><a href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/">把英国山脉塞进大峡谷的可视化</a></li>
-<li><a href="https://wisdomtable.ai/">80 岁老人用 Claude 做的智慧对话场</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI推出GPT-Live-1.2全双工视频</a></li>
+<li><a href="https://www.anthropic.com/conjectures">Anthropic推出Claude Conjectures</a></li>
+<li><a href="https://tactile.earth/cloudburst/">能往里倒水的地形图</a></li>
+<li><a href="https://hamel.dev/blog/posts/benchmarks/">AI榜单的谎言：别信单一分数</a></li>
+<li><a href="https://www.anthropic.com/conjectures">Claude 自己提出了数学猜想</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>
