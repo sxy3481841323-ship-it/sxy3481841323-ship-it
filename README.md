@@ -117,15 +117,15 @@
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/animation-vocabulary/SKILL.md">animation-vocabulary</a>　·　动效、手势与空间叙事</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/figma-designer/SKILL.md">figma-designer</a>　·　界面设计与审美打磨</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
-<li><a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI推出GPT-Live-1.2全双工视频</a></li>
-<li><a href="https://www.anthropic.com/conjectures">Anthropic推出Claude Conjectures</a></li>
-<li><a href="https://tactile.earth/cloudburst/">能往里倒水的地形图</a></li>
-<li><a href="https://hamel.dev/blog/posts/benchmarks/">AI榜单的谎言：别信单一分数</a></li>
-<li><a href="https://www.anthropic.com/conjectures">Claude 自己提出了数学猜想</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2">GPT-Live-1.2 推出全双工视频</a></li>
+<li><a href="https://www.anthropic.com/conjectures">Claude Conjectures 开放科学发现目录</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50968353">Opus 5.5拒写生物代码</a></li>
+<li><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Rattle解析器三处bug被扒</a></li>
+<li><a href="https://github.com/Bndrwe/bob">给代理用的1MB 3D建模工具</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>

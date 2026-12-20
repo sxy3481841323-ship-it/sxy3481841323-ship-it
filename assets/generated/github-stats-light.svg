@@ -5,7 +5,7 @@
   <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">
     <circle cx="30" cy="64" r="4" fill="#945b24" />
     <text x="44" y="68" fill="#6a5e55">Public Commits</text>
-    <text x="424" y="68" text-anchor="end" font-weight="700" fill="#382b25">169</text>
+    <text x="424" y="68" text-anchor="end" font-weight="700" fill="#382b25">171</text>
 
     <circle cx="30" cy="90" r="4" fill="#465c70" />
     <text x="44" y="94" fill="#6a5e55">Public Repositories</text>
@@ -13,7 +13,7 @@
 
     <circle cx="30" cy="116" r="4" fill="#386653" />
     <text x="44" y="120" fill="#6a5e55">Active Commit Days</text>
-    <text x="424" y="120" text-anchor="end" font-weight="700" fill="#382b25">81</text>
+    <text x="424" y="120" text-anchor="end" font-weight="700" fill="#382b25">82</text>
 
     <circle cx="30" cy="142" r="4" fill="#a74439" />
     <text x="44" y="146" fill="#6a5e55">Shared Skills Published</text>
@@ -26,7 +26,7 @@
   <!-- Right: Streak Stats -->
   <rect x="470.5" y="0.5" width="449" height="187" rx="10" fill="#faf7f1" stroke="#ded5ca" />
   <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
-    <text x="542" y="92" font-size="28" font-weight="800" fill="#382b25">169</text>
+    <text x="542" y="92" font-size="28" font-weight="800" fill="#382b25">171</text>
     <text x="542" y="116" font-size="12" font-weight="600" fill="#6a5e55">Total Commits</text>
     <text x="542" y="136" font-size="11" fill="#6a5e55">Feb 05 – Present</text>
 
@@ -34,13 +34,13 @@
 
     <circle cx="695" cy="84" r="42" fill="none" stroke="#ece4d8" stroke-width="6" />
     <circle cx="695" cy="84" r="42" fill="none" stroke="#a74439" stroke-width="6" stroke-dasharray="220 44" stroke-linecap="round" transform="rotate(-90 695 84)" />
-    <text x="695" y="95" font-size="30" font-weight="800" fill="#382b25">27</text>
+    <text x="695" y="95" font-size="30" font-weight="800" fill="#382b25">28</text>
     <text x="695" y="148" font-size="12" font-weight="700" fill="#945b24">Current Streak (Days)</text>
 
     <line x1="775" y1="34" x2="775" y2="154" stroke="#ded5ca" stroke-width="1" />
 
-    <text x="848" y="92" font-size="28" font-weight="800" fill="#382b25">27</text>
+    <text x="848" y="92" font-size="28" font-weight="800" fill="#382b25">28</text>
     <text x="848" y="116" font-size="12" font-weight="600" fill="#6a5e55">Longest Streak</text>
-    <text x="848" y="136" font-size="11" fill="#6a5e55">Nov 23 – Dec 19</text>
+    <text x="848" y="136" font-size="11" fill="#6a5e55">Nov 23 – Dec 20</text>
   </g>
 </svg>
