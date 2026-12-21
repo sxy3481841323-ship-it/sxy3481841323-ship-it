@@ -117,15 +117,15 @@
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/figma-designer/SKILL.md">figma-designer</a>　·　界面设计与审美打磨</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/pptx-posters/SKILL.md">pptx-posters</a>　·　视觉艺术、品牌与演示</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
-<li><a href="https://openai.com/index/introducing-gpt-live-1-2">GPT-Live-1.2 推出全双工视频</a></li>
-<li><a href="https://www.anthropic.com/conjectures">Claude Conjectures 开放科学发现目录</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50968353">Opus 5.5拒写生物代码</a></li>
-<li><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Rattle解析器三处bug被扒</a></li>
-<li><a href="https://github.com/Bndrwe/bob">给代理用的1MB 3D建模工具</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2">GPT-Live-1.2 上线全双工视频</a></li>
+<li><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Gemini Live 1 与双工版提升自然对话</a></li>
+<li><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic 被指威胁科研自由</a></li>
+<li><a href="https://github.com/the-shop/mitnc">MIT+禁止 Claude 许可证</a></li>
+<li><a href="https://www.v2ex.com/t/1266158">Skydive 真值这价吗</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>
