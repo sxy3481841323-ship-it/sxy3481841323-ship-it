@@ -117,15 +117,15 @@
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
 <p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/deepseek-collab/SKILL.md">deepseek-collab</a>　·　界面设计与审美打磨</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/choreograph/SKILL.md">choreograph</a>　·　动效、手势与空间叙事</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
-<li><a href="https://openai.com/index/chatgpt-financial-services-updates">ChatGPT 金融服务版升级 GPT-6.3 Astra</a></li>
-<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI 发布 GPT-6.2 Cyber 安全模型</a></li>
-<li><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">Claude 连写个分词器都不肯了</a></li>
-<li><a href="https://news.ycombinator.com/item?id=51002896">从 Claude Code 出走的人都去了哪</a></li>
-<li><a href="https://claude.com/changelog/claude-opus-5-6-data-retention">Opus 5.6 默认要留存你的数据</a></li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 与 Sonnet 5.6 发布</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2">GPT-Live-1.2 支持全双工视频</a></li>
+<li><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">Claude 拒做自家网站的安全审计</a></li>
+<li><a href="https://github.com/minimaxir/hacker-news-undocumented">HN 那些没写进文档的隐藏功能</a></li>
+<li><a href="https://devin.ai/blog/neon-vs-opus">Neon 对 Opus：benchmark 测不出的差距</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>
