@@ -114,18 +114,18 @@
 ## 近期动态
 
 <!-- live_feed starts -->
+<p><code>12-24</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/fa9b08511800c2f174dee114fabbbb3e944592c8">新增 6 presentation/utility skills, refine categories, remove untracked quant ref</a></p>
+<p><code>12-24</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/7daee33acec4ddd8310813a38f26801f10c6c2fd">新增 9 Blender archviz, color-expert, and Three.js PBR skills</a></p>
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
-<p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/eab1c8c95cf85d6c738afbdef95ee787eddca95d">加入夜间任务、DeepSeek 协作与双风格界面设计</a></p>
-<p><code>11-27</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/755a7fcc5dfc45d158f9280d4af59234eb5f224f">加入 3D 水面与材质、音频合成及插画技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/impeccable/SKILL.md">impeccable</a>　·　界面设计与审美打磨</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/threejs-interaction/SKILL.md">threejs-interaction</a>　·　3D、材质与交互场景</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
 <li><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI发布GPT-6.2 Cyber安全模型</a></li>
-<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic发布Claude 5.6系列</a></li>
-<li><a href="https://news.ycombinator.com/item?id=51019938">Claude 是不是管得太宽了</a></li>
-<li><a href="https://github.com/openai/codex/issues/70477">Codex 拒绝写代码作曲了</a></li>
-<li><a href="https://huggingface.co/zai-org/GLM-5.4">GLM-5.4 权重终于放出来了</a></li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic发布Claude 5.6新模型</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51061881">人人都在造工具，却没人用</a></li>
+<li><a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">Anthropic 员工承认 Opus 5.6 太爱守规矩</a></li>
+<li><a href="https://github.com/CyberTofue/Superintelligence-1">名字很狂的 7290 万参数小模型</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>

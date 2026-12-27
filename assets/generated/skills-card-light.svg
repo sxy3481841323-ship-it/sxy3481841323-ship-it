@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="223" viewBox="0 0 920 223" role="img" aria-label="agent-skills 的 142 项共享技能与双向同步" font-family="Arial, Helvetica, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#382B25">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="223" viewBox="0 0 920 223" role="img" aria-label="agent-skills 的 156 项共享技能与双向同步" font-family="Arial, Helvetica, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#382B25">
 <rect width="920" height="223" fill="#FAF7F1" rx="8"/>
 <text x="30" y="54" font-size="27" font-weight="700" fill="#A74439" text-anchor="start">agent-skills</text>
-<text x="186" y="54" font-size="19" font-weight="600" fill="#A74439" text-anchor="start">142 项</text>
+<text x="186" y="54" font-size="19" font-weight="600" fill="#A74439" text-anchor="start">156 项</text>
 <text x="30" y="84" font-size="17" font-weight="400" fill="#6E5B50" text-anchor="start">SKILL.md + Scripts + Assets</text>
 <text x="423" y="54" font-size="22" font-weight="700" fill="#382B25" text-anchor="middle">sync_skills.py</text>
 <text x="423" y="84" font-size="17" font-weight="400" fill="#6E5B50" text-anchor="middle">双向同步校验</text>
