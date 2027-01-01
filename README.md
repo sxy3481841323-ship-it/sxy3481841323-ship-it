@@ -117,15 +117,15 @@
 <p><code>12-24</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/fa9b08511800c2f174dee114fabbbb3e944592c8">新增 6 presentation/utility skills, refine categories, remove untracked quant ref</a></p>
 <p><code>12-24</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/7daee33acec4ddd8310813a38f26801f10c6c2fd">新增 9 Blender archviz, color-expert, and Three.js PBR skills</a></p>
 <p><code>12-13</code>　agent-skills　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/commit/03042cffa7555b6170c519b3838b011b28c198aa">新增 Blender、GLSL、WebGL 动效和安全审计技能</a></p>
-<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/threejs-performance/SKILL.md">threejs-performance</a>　·　3D、材质与交互场景</p>
+<p><strong>今日技能</strong>　<a href="https://github.com/sxy3481841323-ship-it/agent-skills/blob/main/skills/latex-posters/SKILL.md">latex-posters</a>　·　视觉艺术、品牌与演示</p>
 <details>
 <summary>野生 AI 雷达 · 本期选读</summary>
 <ul>
-<li><a href="https://openai.com/index/chatgpt-financial-services-updates">金融版ChatGPT升级GPT-6.3 Astra</a></li>
-<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI发布GPT-6.2 Cyber网络安全模型</a></li>
-<li><a href="https://www.v2ex.com/t/1268945">有人高价回收解封 Claude 号跑蒸馏</a></li>
-<li><a href="https://www.jonathanlhuang.com/llms/">图解大模型原理：直观可视化教程</a></li>
-<li><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md：给 AI 编码器嗑一口</a></li>
+<li><a href="https://openai.com/index/chatgpt-financial-services-updates">金融服务版 ChatGPT 接入 GPT-6.3 Astra</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI 发布 GPT-6.2 Cyber</a></li>
+<li><a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Opus 5.6 暗改项目惹众怒</a></li>
+<li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT 桌面端偷传本地代码</a></li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic 撤下静默扫描设备功能</a></li>
 </ul>
 <p><a href="https://sxy3481841323-ship-it.github.io/ai-pulse-radar/">打开完整雷达 →</a></p>
 </details>
